@@ -1,6 +1,20 @@
-# Playwright Tests
+# SauceDemo E2E — Playwright + TypeScript
+
+[![Playwright Tests](https://github.com/Andre-ognibene/saucedemo-e2e-playwright/actions/workflows/playwright.yml/badge.svg)](https://github.com/Andre-ognibene/saucedemo-e2e-playwright/actions/workflows/playwright.yml)
+
 
 Projeto de testes end-to-end (E2E) com [Playwright](https://playwright.dev) e TypeScript, usando o site de demonstração [SauceDemo](https://www.saucedemo.com) como alvo.
+
+## Cenários cobertos
+
+| Área | Cenários |
+|---|---|
+| Login | Usuário padrão, usuário bloqueado, senha incorreta, usuário obrigatório, senha obrigatória |
+| Catálogo | Exibe 6 produtos após login, ordenação por preço (menor → maior) |
+| Carrinho | Adicionar produto atualiza contador, produto aparece no carrinho, remover produto |
+| Checkout | Fluxo completo de compra, validação de nome obrigatório |
+
+Total: 12 cenários automatizados em 4 arquivos de teste.
 
 ## Estrutura
 
@@ -78,3 +92,8 @@ O workflow em `.github/workflows/playwright.yml` roda os testes a cada push e pu
 1. Se for uma nova página, crie uma classe em `pages/` seguindo o padrão das existentes.
 2. Registre-a em `fixtures/index.ts` se quiser usá-la como fixture.
 3. Crie o arquivo `tests/nome.spec.ts` com seus casos de teste.
+
+
+## Autor
+
+**André Gustavo Ognibene** — Analista de QA Júnior (Runtec Brasil), formado em Análise e Desenvolvimento de Sistemas pela Fatec Jundiaí (2026). Experiência com Playwright, Pytest, Python, TypeScript, SQL e testes de API REST.
